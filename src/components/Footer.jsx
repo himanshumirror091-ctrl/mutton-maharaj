@@ -1,0 +1,4 @@
+import {Link} from 'react-router-dom';import {BIZ} from '../data/business.js';import Img from './Img.jsx';
+export default function Footer(){return <footer><div className="cols"><div><span className="logo big"><Img name="logo" ext="webp" alt="Mutton Maharaja logo"/></span><h2>{BIZ.name}</h2><p>{BIZ.tagline}</p><p>Handi mutton, handi chicken and thalis in Kadru.</p></div>
+<div><Link to="/">Home</Link><Link to="/about">About Us</Link><Link to="/menu">Menu</Link><Link to="/contact">Contact</Link></div>
+<address>{BIZ.address}<a href={`tel:+91${BIZ.phone}`}>Call {BIZ.phone}</a><a href={`https://wa.me/91${BIZ.whatsapp}`}>WhatsApp {BIZ.whatsapp}</a><a href={`mailto:${BIZ.email}`}>{BIZ.email}</a><a href={BIZ.insta} target="_blank" rel="noreferrer">Instagram {BIZ.handle}</a></address></div><p>© 2026 Mutton Maharaja. All Rights Reserved.</p></footer>}

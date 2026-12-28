@@ -1,0 +1,191 @@
+[
+ {
+  "id": "handi-mutton-0",
+  "cat": "Handi Mutton",
+  "name": "Handi Mutton",
+  "portion": "1 kg",
+  "price": 1600,
+  "image": "handi-mutton",
+  "desc": "Traditional handi mutton."
+ },
+ {
+  "id": "handi-mutton-1",
+  "cat": "Handi Mutton",
+  "name": "Handi Mutton",
+  "portion": "½ kg",
+  "price": 800,
+  "image": "handi-mutton",
+  "desc": "Traditional handi mutton."
+ },
+ {
+  "id": "handi-mutton-2",
+  "cat": "Handi Mutton",
+  "name": "Handi Mutton",
+  "portion": "¼ kg",
+  "price": 400,
+  "image": "handi-mutton",
+  "desc": "Traditional handi mutton."
+ },
+ {
+  "id": "handi-mutton-3",
+  "cat": "Handi Mutton",
+  "name": "Handi Mutton",
+  "portion": "100 g",
+  "price": 160,
+  "image": "handi-mutton",
+  "desc": "Traditional handi mutton."
+ },
+ {
+  "id": "handi-chicken-0",
+  "cat": "Handi Chicken",
+  "name": "Handi Chicken",
+  "portion": "1 kg",
+  "price": 800,
+  "image": "handi-chicken",
+  "desc": "Traditional handi chicken."
+ },
+ {
+  "id": "handi-chicken-1",
+  "cat": "Handi Chicken",
+  "name": "Handi Chicken",
+  "portion": "½ kg",
+  "price": 400,
+  "image": "handi-chicken",
+  "desc": "Traditional handi chicken."
+ },
+ {
+  "id": "handi-chicken-2",
+  "cat": "Handi Chicken",
+  "name": "Handi Chicken",
+  "portion": "¼ kg",
+  "price": 200,
+  "image": "handi-chicken",
+  "desc": "Traditional handi chicken."
+ },
+ {
+  "id": "handi-chicken-3",
+  "cat": "Handi Chicken",
+  "name": "Handi Chicken",
+  "portion": "100 g",
+  "price": 80,
+  "image": "handi-chicken",
+  "desc": "Traditional handi chicken."
+ },
+ {
+  "id": "mt",
+  "cat": "Thali",
+  "name": "Mutton Thali",
+  "portion": "1 thali",
+  "price": 220,
+  "image": "mutton-thali",
+  "desc": "2 pieces of mutton, 1 plate rice or 5 tawa rotis, salad and papad."
+ },
+ {
+  "id": "em",
+  "cat": "Thali",
+  "name": "Extra Mutton",
+  "portion": "Add-on",
+  "price": 80,
+  "image": "mutton-thali",
+  "desc": "Extra mutton for your thali."
+ },
+ {
+  "id": "ct",
+  "cat": "Thali",
+  "name": "Chicken Thali",
+  "portion": "1 thali",
+  "price": 150,
+  "image": "chicken-thali",
+  "desc": "2 pieces of chicken, 1 plate rice or 4 rotis, salad and papad."
+ },
+ {
+  "id": "ec",
+  "cat": "Thali",
+  "name": "Extra Chicken",
+  "portion": "Add-on",
+  "price": 45,
+  "image": "chicken-thali",
+  "desc": "Extra chicken for your thali."
+ },
+ {
+  "id": "sw",
+  "cat": "Sweets",
+  "name": "Maharaja Sweets",
+  "portion": "1 piece",
+  "price": 50,
+  "image": "sweets",
+  "desc": "Sweet finish, priced per piece."
+ },
+ {
+  "id": "b0",
+  "cat": "Breads & Rice",
+  "name": "Tawa Roti",
+  "portion": "1 piece",
+  "price": 10,
+  "image": "roti",
+  "desc": "Bread to go with your handi."
+ },
+ {
+  "id": "b1",
+  "cat": "Breads & Rice",
+  "name": "Butter Roti",
+  "portion": "1 piece",
+  "price": 20,
+  "image": "roti",
+  "desc": "Bread to go with your handi."
+ },
+ {
+  "id": "b2",
+  "cat": "Breads & Rice",
+  "name": "Plain Paratha",
+  "portion": "1 piece",
+  "price": 30,
+  "image": "paratha",
+  "desc": "Bread to go with your handi."
+ },
+ {
+  "id": "b3",
+  "cat": "Breads & Rice",
+  "name": "Lachha Paratha",
+  "portion": "1 piece",
+  "price": 50,
+  "image": "paratha",
+  "desc": "Bread to go with your handi."
+ },
+ {
+  "id": "b4",
+  "cat": "Breads & Rice",
+  "name": "Rice",
+  "portion": "Full plate",
+  "price": 50,
+  "image": "rice",
+  "desc": "Plate of rice."
+ },
+ {
+  "id": "b5",
+  "cat": "Breads & Rice",
+  "name": "Rice",
+  "portion": "Half plate",
+  "price": 30,
+  "image": "rice",
+  "desc": "Plate of rice."
+ },
+ {
+  "id": "sl",
+  "cat": "Sides & Extras",
+  "name": "Sattu Litti",
+  "portion": "1 piece",
+  "price": 30,
+  "image": "sattu-litti",
+  "desc": "Litti with sattu filling."
+ },
+ {
+  "id": "kl",
+  "cat": "Sides & Extras",
+  "name": "Mutton Keema Litti",
+  "portion": "1 piece",
+  "price": 80,
+  "image": "keema-litti",
+  "desc": "Litti with mutton keema filling."
+ }
+]
